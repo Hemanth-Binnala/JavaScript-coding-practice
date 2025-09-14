@@ -1,0 +1,77 @@
+Reverse a string without using built-in reverse.   -- completed
+
+Check if a string is a palindrome.                  -- completed
+
+Find the maximum and minimum numbers in an array.   -- completed
+
+Remove duplicates from an array.                    -- completed
+
+Flatten a nested array without using .flat().       -- completed
+
+Find the second largest number in an array.         -- completed
+
+Write a function to check if two strings are anagrams. --completed
+
+Count the frequency of each character in a string.     -- completed
+
+Rotate an array k times to the right.
+
+Find the intersection of two arrays.
+
+🔹 Functions & Closures
+
+Write a polyfill for Array.prototype.map.
+
+Implement a custom debounce function.
+
+Implement a custom throttle function.
+
+Create a function that adds numbers like add(2)(3)(4)() → 9.
+
+Explain and implement currying with an example.
+
+Implement memoization for a function (e.g., factorial).
+
+🔹 Objects & Advanced Concepts
+
+Deep clone a nested object.
+
+Compare two objects for equality.
+
+Create a function that converts an object into a query string.
+
+Implement a polyfill for Function.prototype.bind.
+
+Explain event delegation and implement a small example.
+
+Write code to flatten an object with nested keys into dot notation.
+
+🔹 Asynchronous JavaScript
+
+Implement a function that fetches data every 5 seconds until a condition is met.
+
+Write a function using Promise.all to fetch data from multiple APIs.
+
+Implement a retry mechanism for a failed API call.
+
+Write a custom implementation of Promise.all.
+
+Write a function that executes promises sequentially (not in parallel).
+
+Explain async/await with an example of error handling.
+
+🔹 Tricky / Logical Questions
+
+console.log(typeof null) → Why is it "object"?
+
+console.log([] == ![]) → Explain the output.
+
+Implement a function to find non-repeating characters in a string.
+
+Write a function that returns Fibonacci sequence up to n.
+
+Write a function to implement a simple calculator using prefix notation.
+
+Explain difference between forEach, map, filter, and reduce with examples.
+
+Implement a function that finds missing numbers in an array from 1 to n.
