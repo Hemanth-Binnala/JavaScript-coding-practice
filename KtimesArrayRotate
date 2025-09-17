@@ -1,0 +1,90 @@
+///////////////////////////////////THIS IS TO ROTATE TO RIGHT////////////////////////////////////////////
+
+arr = [12,35,80,224,80,85]
+
+function sortArr(a,s){
+    l = a.length;
+    s = s % l;
+    for(let i=0;i < s;i++){
+        let last = a[l-1];
+        for(let j=l-1;j>0;j--){
+            a[j] = a[j-1]
+        }
+        a[0] = last;
+    }
+    return a;
+}
+console.log(sortArr(arr,5));
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+arr = [12,35,80,224,80,85]
+
+function sortArr(a,s){
+    s = s % a.length;
+    return a.slice(-s).concat(a.slice(0,-s))
+}
+
+console.log(sortArr(arr,3));
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+arr = [12,35,80,224,80,85]
+
+function sortArr(a,s){
+    s = s % a.length
+    for(let i=0;i<s;i++){
+        arr.unshift(arr.pop())
+    }
+    return a;
+}
+
+console.log(sortArr(arr,2));
+
+///////////////////////////////////////THIS IS TO ROTATE TO LEFT////////////////////////////////////////////
+
+function rotateLeft(a, k) {
+  let n = a.length;
+  k = k % n;
+
+  for (let i = 0; i < k; i++) {
+    let first = a[0];
+    for (let j = 0; j < n - 1; j++) {
+      a[j] = a[j + 1];
+    }
+    a[n - 1] = first;
+  }
+
+  return a;
+}
+
+let arr = [12, 35, 80, 224, 80, 85];
+console.log(rotateLeft(arr, 2)); 
+// [80, 224, 80, 85, 12, 35]
+
+///////////////////////////////////////////////////////////////////////////////////////////////
+
+arr = [12,35,80,224,80,85]
+
+function sortArr(a,s){
+    s = s % a.length;
+    return a.slice(s).concat(a.slice(0,s))
+}
+
+console.log(sortArr(arr,2));
+
+///////////////////////////////////////////////////////////////////////////////////////////////
+
+arr = [12,35,80,224,80,85]
+
+function sortArr(a,s){
+    s = s % a.length
+    for(let i=0;i<s;i++){
+        arr.push(arr.shift())
+    }
+    return a;
+}
+
+console.log(sortArr(arr,2));
+
+

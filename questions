@@ -14,23 +14,23 @@ Write a function to check if two strings are anagrams. --completed
 
 Count the frequency of each character in a string.     -- completed
 
-Rotate an array k times to the right.
+Rotate an array k times to the right.                   -- completed
 
-Find the intersection of two arrays.
+Find the intersection of two arrays.                    --completed
 
 🔹 Functions & Closures
 
-Write a polyfill for Array.prototype.map.
+Write a polyfill for Array.prototype.map.        -- completed   
 
-Implement a custom debounce function.
+Implement a custom debounce function.            -- completed
 
-Implement a custom throttle function.
+Implement a custom throttle function.              -- completed
 
-Create a function that adds numbers like add(2)(3)(4)() → 9.
+Create a function that adds numbers like add(2)(3)(4)() → 9.  -- completed
 
-Explain and implement currying with an example.
+Explain and implement currying with an example.        -- completed ; refer to chatgpt for generic currying function
 
-Implement memoization for a function (e.g., factorial).
+Implement memoization for a function (e.g., factorial). -- completed
 
 🔹 Objects & Advanced Concepts
 
@@ -62,9 +62,9 @@ Explain async/await with an example of error handling.
 
 🔹 Tricky / Logical Questions
 
-console.log(typeof null) → Why is it "object"?
+console.log(typeof null) → Why is it "object"?        -- completed ; javascript bug
 
-console.log([] == ![]) → Explain the output.
+console.log([] == ![]) → Explain the output.          -- completed ; empty obj - 0 and true to false
 
 Implement a function to find non-repeating characters in a string.
 
